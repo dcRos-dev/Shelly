@@ -1,0 +1,30 @@
+# IDE/Project files
+*.csproj
+*.unityproj
+*.sln
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+MemoryCaptures/
+UserSettings/
+
+# Build artifacts / packages
+*.unitypackage
+*.apk
+*.aab
+
+# OS generated files
+.DS_Store
+Thumbs.db
